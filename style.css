@@ -1,0 +1,52 @@
+body {
+    background-color: lightgray;
+}
+
+h1 {
+    color: blue;
+    padding: 20px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+nav a {
+    color: purple;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    margin: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-color: blue;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 8px;
+    flex: 1;
+}
+
+form {
+    margin: 20px 0;
+}
+
+label {
+    display: block;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: darkred;
+}
